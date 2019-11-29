@@ -4,7 +4,7 @@
 
 ---
 
-**Note: ROOT 教程对A5CNB19 无效,执行步骤之后没有 ROOT. ** 只能使用 ivoyroot 的方法获取临时root. 参见 [这里](https://github.com/jemyzhang/iovyroot/tree/nokia-n1) 
+**Note: ROOT 教程对A5CNB19 无效,执行步骤之后没有 ROOT.** 只能使用 ivoyroot 的方法获取临时root. 参见 [这里](https://github.com/jemyzhang/iovyroot/tree/nokia-n1) 
 
 也有其他方法ROOT, 参见百度贴吧. 图片载入出了问题, 以后修正. 
 
@@ -34,48 +34,7 @@
 | twrp2.8.7.1-nokia-n1-zh.img | 网友编译的 2.8 的 twrp, 中文 |
 
 
-
-
-## 前期准备
-
-1. 在设置>关于平板电脑 连点5次版本号,启动开发者选项
-
-2. 在开发者选项打开OEM 解锁和USB 调试.
-
-3. 准备好需要的资料.
-
-A5CNB19 是大陆B19包, A5FMB19 是台版, Magisk-18.1.zip 是ROOT 的工具. 最后的两个recovery 也是同理. n1_twrp_rec.img 是twrp 的recovery. 下载你需要的东西,通常需要一个固件(B19), 对应的 recovery, 以及 twrp 的rec, Magisk.zip. 其中 最新的 magisk.zip 可以从[topjohnwu](https://github.com/topjohnwu/Magisk/releases) 处下载到, 建议使用最新的 magisk.
-
-4. 设置好ADB工具.
-
-使用 `platform-tools.zip` 中的文件更新你的 `adb` 到最新版, 最新版的 `platform-tools` 可以在 [Android Developers](https://developer.android.com/studio/releases/platform-tools) 下载到, 本文仅提供 windows 版, 其他版本请到 [Android Developers](https://developer.android.com/studio/releases/platform-tools)  下载.
-
-你可以打开 Powershell 输入 `adb version` 查看当前的 `adb` 版本, 
-
-![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222300.png)
-
-如果你输入过后报错,说明你没有将 adb 添加到系统环境变量, 按如下步骤将它添加到系统环境变量:
-
-* 将 `platform-tools.zip` 的文件解压到一个你喜欢的文件夹,例如 `C:\Android`
-
-![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222408.png)
-
-* 用小娜搜索系统环境变量,进入
-
-  ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222524.png)
-* 选择环境变量
-
-![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222551.png)
-
-* 选择**系统变量**的 `Path` 选择编辑
-
-![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222612.png)
-
-* 选择**新建**, 输入你的存放 adb 文件的文件夹, 比如我的 `C:\Android` ,一路点击确定,直到退出.
-
-![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222638.png)
-
-* 再次尝试 ` adb version` 命令.
+如果你没有安装 Adb/Fastboot 驱动， 请看[安装Adb/Fastboot驱动](https://github.com/sukanka/NokiaN1Root/wiki/%E5%AE%89%E8%A3%85-Adb-Fastboot-%E9%A9%B1%E5%8A%A8)
 
 ## 基本步骤
 
