@@ -6,10 +6,7 @@
 
 **Note: ROOT 教程对A5CNB19 无效,执行步骤之后没有 ROOT.** 只能使用 ivoyroot 的方法获取临时root. 参见 [这里](https://github.com/jemyzhang/iovyroot/tree/nokia-n1) 
 
-也有其他方法ROOT, 参见百度贴吧. 图片载入出了问题, 以后修正. 
-
-最近将本地的MD 文件导出成了HTML, 恢复了部分图片, 因此将HTML 一并上传.
-
+也有其他方法ROOT, 参见百度贴吧. 本次修复部分图片问题。
 ## 文件下载
 
 所有文件可从 链接: https://pan.baidu.com/s/1KTmXyjIgBHd0AY3X7YTpXw 提取码: 2333 下载到 (我不会使用 glf) , 该连接比本文多两个大文件.
@@ -34,11 +31,10 @@
 | twrp2.8.7.1-nokia-n1-zh.img | 网友编译的 2.8 的 twrp, 中文 |
 
 
-如果你没有安装 Adb/Fastboot 驱动， 请看[安装Adb/Fastboot驱动](https://github.com/sukanka/NokiaN1Root/wiki/%E5%AE%89%E8%A3%85-Adb-Fastboot-%E9%A9%B1%E5%8A%A8)
 
 ## 基本步骤
 
-下面是基本步骤
+如果你没有安装 Adb/Fastboot 驱动， 请看[安装Adb/Fastboot驱动](https://github.com/sukanka/NokiaN1Root/wiki/%E5%AE%89%E8%A3%85-Adb-Fastboot-%E9%A9%B1%E5%8A%A8)，下面是基本步骤
 
 1. 进入bootloader, 解锁
 2. 将你需要的ROM 的recovery 刷入 boot 分区, 正常重启, 进入recovery 分区,使用sideload 刷入需要的ROM.
@@ -103,25 +99,15 @@ fastboot flash  boot n1_twrp_rec.img
 
 然后重启， 在Start 界面按下电源键， 进入 twrp
 
-
-
 将最下面的滑块滑到最右边， 进入主菜单，
-
-
 
 选择 `INSTALL` 再选择你存放资料的文件夹，选择 `Install Image`
 
-
-
 刷入 boot, 选择刷入到boot 分区,滑块滑到最右边
-
-
 
 再返回那个文件夹，选择 Install Zip, 安装Magisk，
 
 滑块滑到最右边，
-
-
 
 刷完先 Wipe cache/dalvik, 滑动滑块确认。之后直接重启， 选择Reboot System. 在Start 界面按下电源键， 开机！
 
@@ -134,3 +120,6 @@ fastboot flash  boot n1_twrp_rec.img
 1. 百度贴吧 @850935381的帖子 [国行cnb19救砖工具](http://c.tieba.baidu.com/p/5072783903?fr=good) 获得国行 B19 的recovery
 2. 从XDA 获得 Magisk-v18.1.zip [来源点此处](https://forum.xda-developers.com/apps/magisk/official-magisk-v7-universal-systemless-t3473445) 
 3. 其他资源获得的时间太早, 来源记不清了. 在此鸣谢
+
+## Todo
+* 继续补图
