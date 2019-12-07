@@ -77,10 +77,13 @@ fastboot flash  boot recovery-cnb19.img
 adb sideload A5CNB19_update.zip
 ```
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222800.png)
+
 等到 100% 就会自己重启，就好了。完成了是这样的:
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222822.png)
+
 然后重启到系统，把其他东西(boot, Magisk, twrp_rec) 复制到 N1，我把这些都复制过去了。
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207212954.png)
+
 然后重启到 bootloader， 在命令行输入以下命令来刷入 twrp_rec, **其中 rec 可以直接从文件管理器拖进去.**
 ```
 fastboot flash  boot n1_twrp3.0_rec.img
