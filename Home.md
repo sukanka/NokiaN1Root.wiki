@@ -47,13 +47,13 @@
 
 ## 详细步骤(以刷A5CNB19为例)
 
-我想从 A5FMB19 刷到 A5CNB19 并且我已经解锁了,如果你没有解锁, 你需要先将N1连接到电脑,然后打开 Powershell (或者Cmd), 输入 
+我想从 A5FMB19 刷到 A5CNB19 并且我已经解锁了,如果你没有解锁, 你需要先将N1连接到电脑,然后打开 Powershell (或者Cmd), 输入以下命令来重启到 bootloader. 
 
 ```
 adb reboot bootloader
 ```
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207212153.jpg)
 
-重启到 bootloader
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222702.png)
 
