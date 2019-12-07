@@ -60,7 +60,10 @@ adb reboot bootloader
 fastboot oem unlock
 ```
 
-注意解锁会失去所有数据!
+注意解锁会失去所有数据! 根据 @ithaibo 的[评论](https://github.com/sukanka/NokiaN1Root/issues/1#issuecomment-504268980) 建议使用再清除一次数据,即可正常开机.
+```
+fastboot -w
+```
 
 然后将  recovery 刷入到 boot 分区, 提示, 可直接将 recovery 拖到 powershell 中 
 
