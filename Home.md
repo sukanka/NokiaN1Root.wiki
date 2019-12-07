@@ -52,8 +52,7 @@
 ```
 adb reboot bootloader
 ```
-![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207212153.jpg)
-
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207212424.jpg)
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222702.png)
 
