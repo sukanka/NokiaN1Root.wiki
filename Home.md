@@ -89,27 +89,45 @@ adb sideload A5CNB19_update.zip
 
 然后重启到系统，把其他东西(boot, Magisk, twrp_rec) 复制到 N1，我把这些都复制过去了。
 
-然后重启到 bootloader， 刷入 twrp_rec.
+然后重启到 bootloader， 在命令行输入以下命令来刷入 twrp_rec, **其中 rec 可以直接从文件管理器拖进去.**
 
 ```
-fastboot flash  boot n1_twrp_rec.img
+fastboot flash  boot n1_twrp3.0_rec.img
 ```
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222959.png)
 
 然后重启， 在Start 界面按下电源键， 进入 twrp
 
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207211240.png)
+
 将最下面的滑块滑到最右边， 进入主菜单，
+
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207211327.png)
 
 选择 `INSTALL` 再选择你存放资料的文件夹，选择 `Install Image`
 
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207211347.png)
+
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207211413.png)
+
 刷入 boot, 选择刷入到boot 分区,滑块滑到最右边
+
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207211531.png)
+
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207211547.png)
 
 再返回那个文件夹，选择 Install Zip, 安装Magisk，
 
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207211347.png)
+
 滑块滑到最右边，
 
-刷完先 Wipe cache/dalvik, 滑动滑块确认。之后直接重启， 选择Reboot System. 在Start 界面按下电源键， 开机！
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207211659.png)
+
+
+
+刷完先 Wipe cache/dalvik, 滑动滑块确认。之后直接重启， 选择Reboot System. 在Start 界面按下电源键， 开机！![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191207211717.png)
 
 ## 致谢
 
