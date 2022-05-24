@@ -1,12 +1,11 @@
 # Nokia N1 B19 ROOT 教程
 
-
 ---
 
 **Note: ROOT 教程对A5CNB19 无效,执行步骤之后没有 ROOT.** 只能使用 ivoyroot 的方法获取临时root. 参见 [这里](https://github.com/jemyzhang/iovyroot/tree/nokia-n1) .也有其他方法ROOT, 参见百度贴吧.
 ## 文件下载
 
-所有文件可从 链接: https://dl.sukanka.com/onedrive/Android/NokiaN1/ 下载到, 该连接比本文多两个大文件.
+所有文件可从 链接: https://dl.sukanka.com/ms/Android/NokiaN1 下载到, 该链接比本文多两个大文件.
 
 | 文件               | 说明         |
 | ------------------ | ------------ |
